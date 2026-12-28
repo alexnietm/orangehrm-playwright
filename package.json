@@ -1,0 +1,17 @@
+{
+  "name": "orangehrm-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Casos de OrangeHRM con Playwright y TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "ver": "playwright test --headed",
+    "ui": "playwright test --ui",
+    "informe": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
