@@ -4,7 +4,7 @@ Proyecto de práctica: 10 casos sobre la demo pública de OrangeHRM. Es la versi
 
 **Autor:** Mauro Alexander Nieto, QA tester manual en formación en automatización.
 
-**Estado:** pruebas escritas. La ejecución contra la demo está pendiente; los resultados se anotarán en [casos-de-prueba.md](casos-de-prueba.md).
+**Estado:** 10 de 10 casos pasan contra la demo (28 de diciembre de 2026, Chromium, en [GitHub Actions](https://github.com/alexnietm/orangehrm-playwright/actions/runs/52258661320)). Detalle en [casos-de-prueba.md](casos-de-prueba.md).
 
 ## Cómo ejecutarlo
 
